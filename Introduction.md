@@ -58,9 +58,9 @@ ps. 性能指标取决于目标数据库性能，数据大小等多个因素，�
 <ul>
 <li>Pipeline：从源端到目标端的整个过程描述，主要由一些同步映射过程组成</li>
 <li>Channel：同步通道，单向同步中一个Pipeline组成，在双向同步中有两个Pipeline组成</li>
-<li>DateMediaPair：根据业务表定义映射关系，比如源表和目标表，字段映射，字段组等</li>
-<li>DateMedia : 抽象的数据介质概念，可以理解为数据表/mq队列定义</li>
-<li>DateMediaSource : 抽象的数据介质源信息，补充描述DateMedia</li>
+<li>DataMediaPair：根据业务表定义映射关系，比如源表和目标表，字段映射，字段组等</li>
+<li>DataMedia : 抽象的数据介质概念，可以理解为数据表/mq队列定义</li>
+<li>DataMediaSource : 抽象的数据介质源信息，补充描述DateMedia</li>
 <li>ColumnPair : 定义字段映射关系</li>
 <li>ColumnGroup : 定义字段映射组</li>
 <li>Node : 处理同步过程的工作节点，对应一个jvm</li>
