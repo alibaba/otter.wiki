@@ -205,3 +205,4 @@ Otter QuickStart 如何配置一个任务
 </ol>
 <p>生成了groupKey，1.  可以在数据库配置时，设置url：jdbc:mysql://groupKey=key (更改 key).    2. 在canal配置时，选择HA机制为media，可填入该groupKey进行引用</p>
 <p> </p>
+deep
