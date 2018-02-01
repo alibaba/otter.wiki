@@ -48,7 +48,7 @@ otter.communication.pool.size = 10
 
 ## default zookeeper address，修改为正确的地址，手动选择一个地域就近的zookeeper集群列表
 otter.zookeeper.cluster.default = 127.0.0.1:2181
-## default zookeeper sesstion timeout = 90s
+## default zookeeper session timeout = 90s
 otter.zookeeper.sessionTimeout = 90000
 
 ## otter arbitrate connect manager config
