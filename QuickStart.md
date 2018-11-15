@@ -39,7 +39,8 @@
 网友安装otter过程记录，供未接触java/mvn开发的运维人员使用 ：<a  href="http://blog.sina.com.cn/s/articlelist_1869333262_0_1.html">http://blog.sina.com.cn/s/articlelist_1869333262_0_1.html</a>
 <h1>操作演示</h1>
 <h3> 演示视频（5分钟教你配置一个同步任务）：请点击图片或者<font color="red"><a href="http://www.tudou.com/programs/view/Q-qnCg7d-ew">这里</a></font> </p></h3>
-[![ScreenShot](http://dl2.iteye.com/upload/attachment/0088/3012/4409999b-486f-36d7-a425-962b941b3b15.jpg)](http://www.tudou.com/programs/view/Q-qnCg7d-ew)
+
+[![ScreenShot](http://dl2.iteye.com/upload/attachment/0088/3012/4409999b-486f-36d7-a425-962b941b3b15.jpg)】(http://www.tudou.com/programs/view/Q-qnCg7d-ew)
 
 <p>    演示说明：</p>
 <p>&nbsp;&nbsp;&nbsp;1.  搭建一个数据库同步任务，源数据库ip为：10.20.144.25，目标数据库ip为：10.20.144.29.  源数据库已开启binlog，并且binlog_format为ROW. </p>
