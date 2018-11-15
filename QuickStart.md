@@ -24,6 +24,10 @@
 <p>说明：添加了zookeeper集群后，会在添加node和canal时自动出现在可选列表里。 这也是添加node和canal的一个前提</p>
 <p> </p>
 <h1>环境安装</h1>
+<h2>Docker安装模式</h2>
+<p>1分钟快速 Docker QuickStart : [[Docker_Quickstart]] &nbsp;&nbsp;</p>
+
+<h2>手工安装模式</h2>
 <h3>1.  manager安装</h3>
 <p>      Otter Manager QuickStart： [[Manager_Quickstart]]
 <p> </p>
