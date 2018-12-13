@@ -56,7 +56,7 @@
 <p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;"> </p>
 <p style="color: #333333; background-image: none; margin-top: 10px; margin-bottom: 10px; font-family: Arial, Helvetica, FreeSans, sans-serif;">点击查看打开映射关系信息页面：<br><br><img width="644" src="http://dl2.iteye.com/upload/attachment/0088/2605/db1f9ca4-2ad3-385f-acc5-ede11f8462b9.png" height="404" alt=""><br> <br>说明：</p>
 <ul>
-<li><span style="font-size: 1em; line-height: 1.5;">定义同步的源和目标的表信息 (注意:表明可以不同，可以定义数据库分库/分表)</span></li>
+<li><span style="font-size: 1em; line-height: 1.5;">定义同步的源和目标的表信息 (注意:表名可以不同，可以定义数据库分库/分表)</span></li>
 <li><span style="font-size: 1em; line-height: 1.5;">Push权重 (对应的数字越大，同步会越后面得到同步，优先同步权重小的数据)</span></li>
 <li><span style="font-size: 1em; line-height: 1.5;">FileResolver (数据关联文件的解析类，目前支持动态源码推送,在目标jvm里动态编译生效，不再需要起停同步任务)</span></li>
 <li><span style="font-size: 1em; line-height: 1.5;">EventProcessor (业务自定义的数据处理类，比如可以定义不需要同步status='ENABLE'的记录或者根据业务改变同步的字段信息 简单业务扩展，otter4新特性)</span></li>
