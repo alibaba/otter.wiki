@@ -27,7 +27,9 @@ tar zxvf manager.deployer-$version.tar.gz  -C /tmp/manager</pre>
 <p style="font-size: 14px;"> </p>
 <p style="font-size: 14px;">   3. 配置修改</p>
 <p style="font-size: 14px;"> </p>
-<pre name="code" class="html">## otter manager domain name #修改为正确访问ip，生成URL使用
+
+```
+## otter manager domain name #修改为正确访问ip，生成URL使用
 otter.domainName = 127.0.0.1    
 ## otter manager http port
 otter.port = 8080
@@ -53,7 +55,7 @@ otter.zookeeper.sessionTimeout = 90000
 
 ## otter arbitrate connect manager config
 otter.manager.address = ${otter.domainName}:${otter.communication.manager.port}
-</pre>
+```
    
 <p> </p>
 <p style="font-size: 14px;">   4.  准备启动</p>
