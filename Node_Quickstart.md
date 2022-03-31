@@ -45,8 +45,9 @@ tar zxvf node.deployer-$version.tar.gz  -C /tmp/node  </pre>
 <p> &nbsp;&nbsp;&nbsp;   a.  nid配置  (将环境准备中添加机器后获取到的序号，保存到conf目录下的nid文件，比如我添加的机器对应序号为1)</p>
 <pre class="java" name="code">echo 1 &gt; conf/nid</pre>
 <p> &nbsp;&nbsp;&nbsp;   b.  otter.properties配置修改</p>
-<p>    </p>
-<pre class="java" name="code"># otter node root dir
+
+```
+# otter node root dir
 otter.nodeHome = ${user.dir}/../node 
 ## otter node dir
 otter.htdocs.dir = ${otter.nodeHome}/htdocs
@@ -61,8 +62,8 @@ otter.communication.pool.size = 10
 
 ## otter arbitrate &amp; node connect manager config ， 修改为正确的manager服务地址
 otter.manager.address = 127.0.0.1:1099
-</pre>
-<p> </p>
+```
+
 <p>4.  准备启动</p>
 <pre class="java" name="code">sh startup.sh</pre>
 <p> </p>
